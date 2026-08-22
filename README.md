@@ -42,4 +42,6 @@ Python | Pandas | PostgreSQL | SQL | Power BI | Data Cleaning | Data Analysis
 
 ## 📊 Dashboard
 
-![Online Retail Dashboard](images/dashboard.png)
+![Online Retail Dashboard](powerbi/images/page1.png)
+![Online Retail Dashboard](powerbi/images/page2.png)
+![Online Retail Dashboard](powerbi/images/page3.png)
